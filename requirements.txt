@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+chromadb
+ollama
+PyPDF2
+python-docx
+psutil
+requests
+pydantic>=2.9
+python-dateutil
+aiofiles
+httpx
